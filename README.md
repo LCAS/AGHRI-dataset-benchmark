@@ -4,7 +4,11 @@ This repository is a benchmark workspace for agricultural human detection, track
 
 AGHRI is a multimodal dataset for robot perception of humans in agricultural and off-road environments, with synchronised RGB, depth, fisheye, and 3D LiDAR data collected in strawberry polytunnels, vineyards, footpaths, and farmsides. It supports 2D and 3D human detection, multi-object tracking, multimodal fusion, and person re-identification using identity-consistent annotations.
 
+**Paper:** [AGHRI: A dataset and benchmark for multimodal robot perception of humans in agricultural and off-road environments](https://doi.org/10.1016/j.compag.2026.112705)
+
 **Dataset:** [AGHRI: A dataset for multimodal robot perception of humans in agricultural and off-road environments](https://doi.org/10.24385/lincoln.32982638)
+
+**Dataset tools:** [LCAS/AGHRI-dataset-tools](https://github.com/LCAS/AGHRI-dataset-tools)
 
 The dataset files are not distributed through this Git repository. Download AGHRI separately from the DOI above and configure the task-specific paths described in each component README.
 
@@ -251,3 +255,22 @@ The AGHRI dataset is distributed separately under CC BY 4.0. The dataset licence
 Additional attribution information is recorded in [`NOTICE`](NOTICE) and in the licence or citation files inside the component folders.
 
 If third-party code is added to or redistributed with the repository, its original licence, notices, and citations should be preserved.
+
+## Citation
+
+If you use the AGHRI dataset, dataset tools, or benchmarks in your research, please cite the [journal paper](https://doi.org/10.1016/j.compag.2026.112705):
+
+```bibtex
+@article{Wariyapperuma_2027,
+  title = {AGHRI: A dataset and benchmark for multimodal robot perception of humans in agricultural and off-road environments},
+  author = {Wariyapperuma, Prabuddhi and Huang, Zhuoling and Vu, Hai and Roque, Ernesto and Sanz, Michel and Kulathunga, Geesara and Soriano, Luis and Arevalo, Tito and Cielniak, Grzegorz and Hanheide, Marc and Bohné, Thomas and Guevara, Leonardo},
+  journal = {Computers and Electronics in Agriculture},
+  volume = {258},
+  pages = {112705},
+  year = {2027},
+  month = feb,
+  doi = {10.1016/j.compag.2026.112705}
+}
+```
+
+For the dataset version and its separate citation, see [Dataset Citation](#dataset-citation).
